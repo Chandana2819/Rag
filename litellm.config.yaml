@@ -1,0 +1,8 @@
+model_list:
+  - model_name: groq-llama
+    litellm_params:
+      model: groq/llama-3.3-70b-versatile
+      api_key:
+
+general_settings:
+  max_tokens: 2000

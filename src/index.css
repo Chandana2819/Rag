@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   Base overrides
+========================= */
+
+body {
+  @apply bg-gray-100 text-gray-900;
+}
+
+/* =========================
+   App layout
+========================= */
+
+.app-layout {
+  @apply flex min-h-screen;
+}
+
+.main-area {
+  @apply flex-1 flex flex-col;
+}
+
+.content {
+  @apply p-8;
+}
+
+/* =========================
+   Header
+========================= */
+
+.header {
+  @apply h-14 bg-white border-b border-gray-200 flex items-center justify-end px-6;
+}
+
+.header button {
+  @apply border border-gray-200 bg-white rounded-md px-3 py-1 text-sm cursor-pointer;
+}
+
+/* =========================
+   Sidebar
+========================= */
+
+.sidebar {
+  @apply w-60 bg-white border-r border-gray-200 pt-4;
+}
+
+.sidebar-title {
+  @apply px-6 pb-4 text-lg font-semibold text-orange-500;
+}
+
+.sidebar-menu {
+  @apply flex flex-col;
+}
+
+.sidebar-item {
+  @apply px-6 py-2 text-sm text-gray-700 cursor-pointer;
+}
+
+.sidebar-item:hover {
+  @apply bg-gray-50;
+}
+
+.sidebar-item.active {
+  @apply bg-gray-100 font-semibold text-gray-900;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+  @apply bg-white border border-gray-200 rounded-md max-w-4xl;
+}
+
+.card-header {
+  @apply px-5 py-3 font-semibold border-b border-gray-200;
+}
+
+.card-body {
+  @apply p-5;
+}
+
+.card-muted {
+  @apply text-sm text-gray-500 mb-4;
+}
+
+.card-button {
+  @apply w-full h-9 bg-gray-200 text-gray-700 rounded-md text-sm;
+}
+
+/* =========================
+   User stats
+========================= */
+
+.stats-grid {
+  @apply flex gap-6;
+}
+
+.stat-box {
+  @apply flex-1 bg-gray-50 border border-gray-200 rounded-md p-5;
+}
+
+.stat-number {
+  @apply text-2xl font-semibold;
+}
+
+.stat-label {
+  @apply text-xs text-gray-500 mt-1;
+}
+
+/* =========================
+   Generic Form System
+========================= */
+
+.form-card {
+  @apply max-w-2xl bg-gray-50 rounded-2xl p-8;
+}
+
+.form {
+  @apply flex flex-col gap-4;
+}
+
+.form-group {
+  @apply flex flex-col gap-1;
+}
+
+.form-label {
+  @apply text-sm text-gray-600;
+}
+
+.form-input,
+.form-textarea {
+  @apply bg-blue-50 border border-blue-200 rounded-lg px-4 py-2 text-sm outline-none;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  @apply border-blue-400 bg-white;
+}
+
+.form-textarea {
+  @apply resize-none;
+}
+
+.form-actions {
+  @apply flex items-center gap-4 mt-2;
+}
+
+.form-button {
+  @apply bg-cyan-400 text-black rounded-lg px-5 py-2 text-sm cursor-pointer;
+}
+
+.form-button:hover {
+  @apply bg-cyan-500;
+}
+
+.form-hint {
+  @apply text-sm text-gray-500;
+}
+/* =========================
+   Webhooks / Card UI
+========================= */
+
+.card {
+  @apply bg-white border border-gray-200 rounded-md max-w-4xl;
+}
+
+.card-header {
+  @apply px-5 py-3 font-semibold border-b border-gray-200;
+}
+
+.card-body {
+  @apply p-5;
+}
+
+.card-muted {
+  @apply text-sm text-gray-500 mb-4;
+}
+
+.card-button {
+  @apply w-full h-9 bg-gray-200 text-gray-700 rounded-md text-sm cursor-pointer;
+}
+
+.card-button:hover {
+  @apply bg-gray-300;
+}
